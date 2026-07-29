@@ -32,6 +32,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0704-binary-search](https://github.com/tanvie029-cpu/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/tanvie029-cpu/DSA/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1552-magnetic-force-between-two-balls](https://github.com/tanvie029-cpu/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -55,6 +56,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1552-magnetic-force-between-two-balls](https://github.com/tanvie029-cpu/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 ## Counting
 |  |
 | ------- |
@@ -96,4 +98,5 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0367-valid-perfect-square](https://github.com/tanvie029-cpu/DSA/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/tanvie029-cpu/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/tanvie029-cpu/DSA/tree/master/0875-koko-eating-bananas) |
+| [1552-magnetic-force-between-two-balls](https://github.com/tanvie029-cpu/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 <!---LeetCode Topics End-->
