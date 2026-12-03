@@ -30,6 +30,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0238-product-of-array-except-self](https://github.com/tanvie029-cpu/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/tanvie029-cpu/DSA/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/tanvie029-cpu/DSA/tree/master/0410-split-array-largest-sum) |
+| [0414-third-maximum-number](https://github.com/tanvie029-cpu/DSA/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/tanvie029-cpu/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/tanvie029-cpu/DSA/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -57,6 +58,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0015-3sum](https://github.com/tanvie029-cpu/DSA/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
+| [0414-third-maximum-number](https://github.com/tanvie029-cpu/DSA/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/tanvie029-cpu/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 ## Counting
