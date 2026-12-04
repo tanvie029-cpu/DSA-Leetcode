@@ -29,6 +29,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/tanvie029-cpu/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/tanvie029-cpu/DSA/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/tanvie029-cpu/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/tanvie029-cpu/DSA/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/tanvie029-cpu/DSA/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/tanvie029-cpu/DSA/tree/master/0704-binary-search) |
@@ -92,6 +93,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/tanvie029-cpu/DSA/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/tanvie029-cpu/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/tanvie029-cpu/DSA/tree/master/0410-split-array-largest-sum) |
 ## Binary Search
 |  |
@@ -106,4 +108,8 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0704-binary-search](https://github.com/tanvie029-cpu/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/tanvie029-cpu/DSA/tree/master/0875-koko-eating-bananas) |
 | [1552-magnetic-force-between-two-balls](https://github.com/tanvie029-cpu/DSA/tree/master/1552-magnetic-force-between-two-balls) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/tanvie029-cpu/DSA/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
