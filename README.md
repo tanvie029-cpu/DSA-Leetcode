@@ -26,6 +26,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/tanvie029-cpu/DSA/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/tanvie029-cpu/DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/tanvie029-cpu/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/tanvie029-cpu/DSA/tree/master/0283-move-zeroes) |
@@ -70,6 +71,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/tanvie029-cpu/DSA/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/tanvie029-cpu/DSA/tree/master/0189-rotate-array) |
 | [0367-valid-perfect-square](https://github.com/tanvie029-cpu/DSA/tree/master/0367-valid-perfect-square) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/tanvie029-cpu/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 ## String
@@ -82,6 +84,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0011-container-with-most-water](https://github.com/tanvie029-cpu/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/tanvie029-cpu/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/tanvie029-cpu/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/tanvie029-cpu/DSA/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Greedy
