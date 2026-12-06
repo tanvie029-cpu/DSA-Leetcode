@@ -77,6 +77,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/tanvie029-cpu/DSA/tree/master/0125-valid-palindrome) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/tanvie029-cpu/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 ## Two Pointers
 |  |
@@ -84,6 +85,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0011-container-with-most-water](https://github.com/tanvie029-cpu/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/tanvie029-cpu/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0125-valid-palindrome](https://github.com/tanvie029-cpu/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/tanvie029-cpu/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/tanvie029-cpu/DSA/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
