@@ -54,12 +54,14 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0001-two-sum](https://github.com/tanvie029-cpu/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/tanvie029-cpu/DSA/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/tanvie029-cpu/DSA/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/tanvie029-cpu/DSA/tree/master/1552-magnetic-force-between-two-balls) |
@@ -78,6 +80,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/tanvie029-cpu/DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/tanvie029-cpu/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 ## Two Pointers
 |  |
