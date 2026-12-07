@@ -82,6 +82,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/tanvie029-cpu/DSA/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/tanvie029-cpu/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
@@ -92,6 +93,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0015-3sum](https://github.com/tanvie029-cpu/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/tanvie029-cpu/DSA/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/tanvie029-cpu/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/tanvie029-cpu/DSA/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
