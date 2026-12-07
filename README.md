@@ -55,6 +55,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -69,6 +70,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -81,6 +83,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | ------- |
 | [0125-valid-palindrome](https://github.com/tanvie029-cpu/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/tanvie029-cpu/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 ## Two Pointers
 |  |
@@ -120,4 +123,8 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/tanvie029-cpu/DSA/tree/master/0303-range-sum-query-immutable) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
