@@ -21,6 +21,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/tanvie029-cpu/DSA/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/tanvie029-cpu/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/tanvie029-cpu/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tanvie029-cpu/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -52,6 +53,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tanvie029-cpu/DSA/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/tanvie029-cpu/DSA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
@@ -60,6 +62,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0015-3sum](https://github.com/tanvie029-cpu/DSA/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/tanvie029-cpu/DSA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
@@ -81,6 +84,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/tanvie029-cpu/DSA/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/tanvie029-cpu/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
