@@ -4,9 +4,9 @@ public:
         unordered_map<string, vector<string>> strings;
 
         for(string s : strs){
-            string key=s;
-            sort(key.begin(), key.end());
-            strings[key].push_back(s);
+            string key=s;                  //copy of original value  
+            sort(key.begin(), key.end());  //sort the copy to make key
+            strings[key].push_back(s);     //original values with with same key stored in map
         }
 
         vector<vector <string>> result;
