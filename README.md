@@ -32,6 +32,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0238-product-of-array-except-self](https://github.com/tanvie029-cpu/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/tanvie029-cpu/DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/tanvie029-cpu/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0347-top-k-frequent-elements](https://github.com/tanvie029-cpu/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/tanvie029-cpu/DSA/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/tanvie029-cpu/DSA/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/tanvie029-cpu/DSA/tree/master/0704-binary-search) |
@@ -43,6 +44,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | ------- |
 | [0053-maximum-subarray](https://github.com/tanvie029-cpu/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/tanvie029-cpu/DSA/tree/master/0347-top-k-frequent-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -57,6 +59,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/tanvie029-cpu/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
@@ -66,6 +69,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tanvie029-cpu/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/tanvie029-cpu/DSA/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/tanvie029-cpu/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/tanvie029-cpu/DSA/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/tanvie029-cpu/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/tanvie029-cpu/DSA/tree/master/1552-magnetic-force-between-two-balls) |
@@ -73,6 +77,7 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tanvie029-cpu/DSA/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/tanvie029-cpu/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Math
 |  |
@@ -133,4 +138,16 @@ To strengthen problem-solving skills and prepare for software engineering interv
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/tanvie029-cpu/DSA/tree/master/0387-first-unique-character-in-a-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/tanvie029-cpu/DSA/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/tanvie029-cpu/DSA/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/tanvie029-cpu/DSA/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
