@@ -5,14 +5,19 @@ public:
         return 0;
 
         int i=0;
+        int count=1;
 
         for(int j=1; j<nums.size(); j++){
-            if (nums[j]!=nums[i])
+            if (nums[j]==nums[j-1])
             {
+                continue;
+            }
+            else{
                 i++;
                 nums[i]=nums[j];
+                count++;
             }
         }
-        return i+1;
+        return count;
     }
 };
